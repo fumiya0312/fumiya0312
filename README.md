@@ -3,16 +3,19 @@
 ## Interested 🍣
 
 ### Language
-- Go
+- Node.js
 - JavaScript / TypeScript
 - Python
 
 ### Framework
-- Echo
+- NestJS
+- Fastify
 - Next.js
 
 ### Others
 - AWS
+  - Terraform
+  - AWS CDK
 - GitHub Copilot
 
 ## Stats :chart_with_upwards_trend:
