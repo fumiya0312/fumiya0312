@@ -11,6 +11,7 @@
 - NestJS
 - Fastify
 - Next.js
+- React
 
 ### Others
 - AWS
